@@ -120,6 +120,11 @@
   ],
   "roadmap": [
     {
+      "status": "IN PROGRESS",
+      "title": "Cybersecurity",
+      "description": "Further exploration of ethical hacking frameworks."
+    },
+    {
       "status": "PLANNED",
       "title": "Screen-Time Management System",
       "description": "Credit-bank architecture with Google Family Link automation via Puppeteer."
@@ -133,11 +138,6 @@
       "status": "PLANNED",
       "title": "Custom AI Assistants",
       "description": "Expanding specialized task-based automation and assistant pipelines."
-    },
-    {
-      "status": "IN PROGRESS",
-      "title": "Cybersecurity",
-      "description": "Further exploration of ethical hacking frameworks."
     }
   ]
 }
