@@ -122,7 +122,7 @@
       "repo": "https://github.com/tanvircyber/HackingToolkit_Prank",
       "id": "case_07.log",
       "title": "Hacking Toolkit: Rickroll Prank App",
-      "description": "Hacking Toolkit is an Android app that looks and feels like a full offensive-security suite, with live radar sweeps, streaming terminal logs, staged attack phases and a custom boot sequence. It even pulls the real WiFi networks and Bluetooth devices around you to make every scan feel authentic. Then, at end, the screen glitches, the alarm sounds, and the Rickroll hits, with cats flying everywhere.\n\nNothing is actually hacked, jammed or transmitted. It's a showcase of interface design, sound design and native Android integration: a single-file HTML/JS front end with generated audio, a Kotlin WebView host with a custom native bridge, runtime permission handling, and a CI/CD pipeline that builds and ships the APK automatically on GitHub Actions.",
+      "description": "Hacking Toolkit is an Android app that looks and feels like a full offensive-security suite, with live radar sweeps, streaming terminal logs and staged attack phases. It scans the real WiFi networks and Bluetooth devices around you to make everything feel authentic, then the screen glitches, an alarm sounds, and the Rickroll hits. Nothing is actually hacked or transmitted. It's a showcase of UI and sound design, a Kotlin WebView host with a custom native bridge, and automated APK builds on GitHub Actions.",
       "tags": [
         "Android",
         "Kotlin",
